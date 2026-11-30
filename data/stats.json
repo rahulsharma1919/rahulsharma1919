@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:18:35.801Z",
+  "generatedAt": "2026-11-30T08:08:24.067Z",
   "contributions": 2378,
   "commits": 1732,
   "pullRequests": 150,
@@ -13,27 +13,27 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.5853042023165017
+      "share": 0.5851514157578938
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.27478473933743475
+      "share": 0.274713010116091
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.0690041206541672
+      "share": 0.06924714582965799
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.028546487728384966
+      "share": 0.028539036014211202
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
-      "share": 0.02097386106068295
+      "share": 0.02096838608879739
     }
   ]
 }
