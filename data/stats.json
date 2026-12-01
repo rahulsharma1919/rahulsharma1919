@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-11-30T08:08:24.067Z",
-  "contributions": 2378,
-  "commits": 1732,
-  "pullRequests": 150,
+  "generatedAt": "2026-12-01T15:59:04.071Z",
+  "contributions": 2416,
+  "commits": 1759,
+  "pullRequests": 160,
   "repositories": 20,
   "stars": 0,
   "followers": 0,
   "activeSince": "2023",
-  "current": 4,
+  "current": 6,
   "best": 58,
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.5851514157578938
+      "share": 0.5849973103077284
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.274713010116091
+      "share": 0.27464066171027646
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "share": 0.06924714582965799
+      "share": 0.06949226885888081
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "share": 0.028539036014211202
+      "share": 0.02853151997498816
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
-      "share": 0.02096838608879739
+      "share": 0.02096286385559341
     }
   ]
 }
